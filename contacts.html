@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Muhammad Lutfullah</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><h1>Contact</h1></div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contacts.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="contact-section">
+      <h2>Contact Me</h2>
+      <br/>
+      <p>If you want to reach out, use the form below or email me directly at <a href="mailto:ahmadanfal50@gmail.com">ahmadanfal50@gmail.com</a>.</p>
+      <br/>
+     <form id="contactForm" novalidate>
+        <label>
+          Name
+          <input type="text" name="name" id="name" required minlength="2" />
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" id="email" required />
+        </label>
+
+        <label>
+          Subject
+          <input type="text" name="subject" id="subject" required />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" id="message" required minlength="10"></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit">Send message</button>
+        </div>
+
+        <div id="formMessage" class="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+      </div>
+      <div class="copyright">
+        <p>© <span id="year4"></span> Anfal Ahmad</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
